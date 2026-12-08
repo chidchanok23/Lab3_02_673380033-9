@@ -1,2 +1,2 @@
-I am responsible for: Fizz
+I am responsible for: FizzBuzz Conversion Logic
 
